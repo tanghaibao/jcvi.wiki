@@ -241,6 +241,12 @@ Similarly, we can also have alternative shade style:
 
 ![Grape-peach-blocks-line](https://www.dropbox.com/s/sheaenqyhkd5bbv/Grape-peach-blocks-line.png?raw=1)
 
+Alternative "arrow" glyph style:
+
+    $ python -m jcvi.graphics.synteny blocks grape_peach.bed blocks.layout --glyphstyle=arrow
+
+![Grape-peach-blocks-arrow](https://www.dropbox.com/s/mfcguw2pop8tf2f/Grape-peach-blocks-arrow.png?raw=1)
+
 ## Microsynteny getting fancy
 It is also possible to do more than two matching regions! Similar to the macro-synteny plots, first construct multi-synteny blocks using ``python -m jcvi.compara.synteny mcscan``, then modify the ``blocks.layout`` file to indicate more regions as well as edges between the regions.
 
