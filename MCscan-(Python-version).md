@@ -247,6 +247,12 @@ Alternative "arrow" glyph style:
 
 ![Grape-peach-blocks-arrow](https://www.dropbox.com/s/de0gcykcv1tcrqr/Grape-peach-blocks-arrow.png?raw=1)
 
+For debugging purposes, we can also toggle on the gene names. Not super pretty for dense regions, but it can be handy at times.
+
+    $ python -m jcvi.graphics.synteny blocks grape_peach.bed blocks.layout --genelabel
+
+![Grape-peach-blocks-genelabel](https://www.dropbox.com/s/7umww73rupctujs/Grape-peach-blocks-genelabel.png?raw=1)
+
 ## Microsynteny getting fancy
 It is also possible to do more than two matching regions! Similar to the macro-synteny plots, first construct multi-synteny blocks using ``python -m jcvi.compara.synteny mcscan``, then modify the ``blocks.layout`` file to indicate more regions as well as edges between the regions.
 
