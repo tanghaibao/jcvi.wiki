@@ -12,7 +12,6 @@
 # Dependencies
 Two external command-line tools are needed:
 * [LASTAL](http://last.cbrc.jp). Compile and then move ``lastal`` and ``lastdb`` on your ``PATH``.
-* Optional [SCIP](http://scip.zib.de/). You'll need the executable ``scip`` on your ``PATH``. You can also download a copy from [here](https://github.com/tanghaibao/jcvi-bin/tree/master/bin).
 
 # Workflow
 Let's assume that you want to perform synteny comparison between ``grape`` and ``peach``. This workflow is also available as an online Jupyter notebook (credits: Wayne Decatur [@fomightez](https://github.com/fomightez/mcscan-binder)).
