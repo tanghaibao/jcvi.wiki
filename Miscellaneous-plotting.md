@@ -46,3 +46,22 @@ Chr5	11194537	11194848	centromere
 Run the above command again, now with features indicating where the centromeres are. We have the following output:
 
 ![features](https://www.dropbox.com/s/g4xw8n5funownh6/features.png?raw=1)
+
+Some users may wish to change the labels or the colors of the features. In that case, use a `.idmap` file which is another **tab-separated** file for example `athaliana.idmap`:
+
+```
+LINE/SINE	LS	#377EB8
+LTR	LT	#4DAF4A
+type A	TA	#984EA3
+type B	TB	#FF7F00
+```
+
+Column 2 is the legend label, while column 3 is the desired color. We then pass this file to the command line:
+
+```console
+python -m jcvi.graphics.chromosome features.bed athaliana.idmap \
+    --size=athaliana.sizes --title="*Arabidopsis* genome features" --gauge
+```
+
+![features_idmap](https://www.dropbox.com/s/4saf3kjyhjwlylx/features_idmap.png?raw=1)
+
