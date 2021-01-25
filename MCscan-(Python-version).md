@@ -205,6 +205,7 @@ We can also customize the rotation (in degrees), so we are no longer limited to 
     $ python -m jcvi.graphics.karyotype seqids layout
 
 We have the final product!
+
 ![Grape-peach-cacao-fancy](https://www.dropbox.com/s/9vl3ys3ndvimg4c/grape-peach-cacao.png?raw=1)
 
 ## Microsynteny visualization
@@ -232,6 +233,7 @@ With command below, we can generate a local synteny plot:
     $ python -m jcvi.graphics.synteny blocks grape_peach.bed blocks.layout
 
 The resulting plot looks like below.
+
 ![Grape-peach-blocks](https://www.dropbox.com/s/ix2msddsndwe2ve/grape.peach.blocks.png?raw=1)
 
 Similarly, we can also have alternative shade style:
@@ -246,7 +248,13 @@ Alternative "arrow" glyph style:
 
 ![Grape-peach-blocks-arrow](https://www.dropbox.com/s/de0gcykcv1tcrqr/Grape-peach-blocks-arrow.png?raw=1)
 
-For debugging purposes, we can also toggle on the gene names. Not super pretty for dense regions, but it can be handy at times. Note that `--genelabelsize 6` set the label font size to 6.
+Sometimes we want to match the colors of the genes with respect to their homology as indicated in the `blocks` file.
+
+    $ python -m jcvi.graphics.synteny blocks grape_peach.bed blocks.layout --glyphcolor=orthogroup
+
+![Grape-peach-blocks-orthogroup](https://www.dropbox.com/s/qgdagaqaethwj0v/Grape-peach-blocks-orthogroup.png?raw=1)
+
+Finally, for debugging purposes, we can also toggle on the gene names. Not super pretty for dense regions, but it can be handy at times. Note that `--genelabelsize 6` set the label font size to 6.
 
     $ python -m jcvi.graphics.synteny blocks grape_peach.bed blocks.layout --genelabelsize 6
 
