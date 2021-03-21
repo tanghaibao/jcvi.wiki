@@ -67,6 +67,10 @@ I also like to reformat the Phytozome FASTA files as well.
 
 Okay! Now we are ready for the next step.
 
+Note: occasionally there are certain genome annotations that contain LOTS of isoforms. MCscan does not know that these are really just the same gene and instead treats these as different genes that look like tandem gene duplicates. Normally these will not be an issue since the synteny pipeline removes all but one gene within the tandem gene duplicates and look for synteny at a large window of 20 genes by default but this assumption breaks down with too many isoforms. Therefore, if isoforms are excessive, we suggest adding one option `--primary_only` to the BED generation command above, just keeping one isoform per gene. For example:
+
+    $ python -m jcvi.formats.gff bed --type=mRNA --key=Name --primary_only Vvinifera_145_Genoscope.12X.gene.gff3.gz -o grape.bed
+
 ## Pairwise synteny search
 We now have a clean set of files to proceed.
 
