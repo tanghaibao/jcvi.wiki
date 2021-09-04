@@ -11,7 +11,7 @@
 
 # Dependencies
 Two external command-line tools are needed:
-* [LASTAL](http://last.cbrc.jp). Compile and then move ``lastal`` and ``lastdb`` on your ``PATH``.
+* [LASTAL](https://gitlab.com/mcfrith/last). Compile and then move ``lastal`` and ``lastdb`` on your ``PATH``.
 
 # Workflow
 Let's assume that you want to perform synteny comparison between ``grape`` and ``peach``. This workflow is also available as an online Jupyter notebook (credits: Wayne Decatur [@fomightez](https://github.com/fomightez/mcscan-binder)).
@@ -97,6 +97,8 @@ That's it! This calls LAST to do the comparison, filter the LAST output to remov
     grape.peach.last           grape.peach.lifted.anchors
 
 The ``.last`` file is raw LAST output, ``.last.filtered`` is filtered LAST output, ``.anchors`` is the seed synteny blocks (high quality), ``.lifted.anchors`` recruits additional anchors to form the final synteny blocks.
+
+If you instead see an error `A total of 0 anchor was found. Aborted.`, we are missing LAST. Try downloading and installing [LAST](https://gitlab.com/mcfrith/last) until you have `lastdb` and `lastal` on your path (see [Dependencies](#dependencies)).
 
 Some might ask, what exactly is the `.anchors` file format? [See discussion here](https://github.com/tanghaibao/jcvi/issues/141).
 
