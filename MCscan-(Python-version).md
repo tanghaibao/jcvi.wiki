@@ -266,6 +266,12 @@ Finally, for debugging purposes, we can also toggle on the gene names. Not super
 
 ![Grape-peach-blocks-genelabel](https://www.dropbox.com/s/7umww73rupctujs/Grape-peach-blocks-genelabel.png?raw=1)
 
+To show just a few gene labels, use `--genelabels`.
+
+    $ python -m jcvi.graphics.synteny blocks grape_peach.bed blocks.layout --genelabelsize=10 --genelabels=GSVIVT01012244001,Prupe.1G289800.1,GSVIVT01012225001,Prupe.1G288000.1
+
+![Grape-peach-blocks-genelabel-selected](https://www.dropbox.com/s/u72nwwnxxrp0ryd/Grape-peach-blocks-genelabel-selected.png?raw=1)
+
 ## Microsynteny getting fancy
 It is also possible to do more than two matching regions! Similar to the macro-synteny plots, first construct multi-synteny blocks using ``python -m jcvi.compara.synteny mcscan``, then modify the ``blocks.layout`` file to indicate more regions as well as edges between the regions.
 
