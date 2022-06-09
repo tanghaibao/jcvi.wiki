@@ -5,8 +5,8 @@
    - [Pairwise synteny search](#pairwise-synteny-search)
    - [Pairwise synteny visualization](#pairwise-synteny-visualization)
    - [Macrosynteny visualization](#macrosynteny-visualization)
-   - [Macrosynteny getting fancy](#microsynteny-getting-fancy)
-   - [Microsynteny visualization](#macrosynteny-visualization)
+   - [Macrosynteny getting fancy](#macrosynteny-getting-fancy)
+   - [Microsynteny visualization](#microsynteny-visualization)
    - [Microsynteny getting fancy](#microsynteny-getting-fancy)
 
 # Dependencies
