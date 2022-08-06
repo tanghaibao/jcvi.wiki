@@ -18,6 +18,8 @@ Let's assume that you want to perform synteny comparison between ``grape`` and `
 
 [![Binder](http://mybinder.org/badge.svg)](http://beta.mybinder.org/v2/gh/fomightez/mcscan-binder/master?filepath=index.ipynb)
 
+Additionally, [JBrowse2](https://jbrowse.org/jb2/) now supports direct visualization of `.anchors` format, generated below.
+
 ## Download data
 For MCscan to work, we'll need sequences (``FASTA`` format) and coordinates (``BED`` format). For this example, let's get these data from [Phytozome](https://phytozome.jgi.doe.gov/pz/portal.html).
 
