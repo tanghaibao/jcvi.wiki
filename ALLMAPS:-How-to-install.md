@@ -44,30 +44,7 @@ $ python setup.py build
 $ python setup.py install --user
 ```
 
-### 6. Install JCVI dependencies: concorde, faSize and liftOver
-#### 6.1 From github
-```
-$ git clone git://github.com/tanghaibao/jcvi-bin.git
-$ cp jcvi-bin/bin/* ~/bin            # ~/bin is your own PATH
-```
-#### 6.2 Recompile
-If you cannot execute the binaries, recompile manually.
-```
-# Recompile concorde 
-$ wget http://hgdownload.cse.ucsc.edu/admin/jksrc.zip
-$ unzip jksrc.zip
-$ cd kent
-$ uname -m                          # check your MACHTYPE
-$ export MACHTYPE=i686              # for example, your MACHTYPE is i686    
-$ mkdir ~/bin/$MACHTYPE             # Kent apps will go to this directory
-$ cd src                            
-$ make                              
-$ ls -all ~/bin/$MACHTYPE           # check do you have faSize and liftOver
-$ export PATH=~/bin/$MACHTYPE:$PATH # make sure that ~/bin/i686 is on your path
-$ export PATH=~/bin                 # make sure that ~/bin is on your path as well
-```
-
-### 7. Install ALLMAPS 
+### 6. Install ALLMAPS 
 ```
 $ mkdir code
 $ cd code
@@ -75,7 +52,7 @@ $ git clone git://github.com/tanghaibao/jcvi.git
 $ export PYTHONPATH=/home/username/code:$PYTHONPATH  # make sure the directory is on your PYTHONPATH
 ```
 
-### 8. Test sample data
+### 7. Test sample data
 ```
 $ wget https://www.dropbox.com/s/b497bi2b594m6fp/ALLMAPS-testdata.zip
 $ unzip ALLMAPS-testdata.zip
