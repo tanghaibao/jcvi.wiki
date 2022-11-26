@@ -38,21 +38,6 @@ $ export PYTHONPATH=~/code:$PYTHONPATH
 ```
 If you are somehow stuck, you might need to install the libraries manually, please check out [our installation guide in heavy details](https://github.com/tanghaibao/jcvi/wiki/ALLMAPS:-How-to-install).
 
-### External dependencies
-* [concorde](http://www.math.uwaterloo.ca/tsp/concorde.html)
-* [liftOver](http://hgdownload.cse.ucsc.edu/admin/exe/)
-
-Please note that UCSC's liftOver tool is free for personal and non-profit academic research, but that commercial use requires a license fee. Commercial users can purchase a license for the liftOver tool at the [Genome Browser store](https://genome-store.ucsc.edu/).
-
-Use the following script to download Linux binaries. Due to restrictions on licensing, `liftOver` download is not included in the script. You need to copy the binaries to a directory that's on your `PATH` (for example ~/bin).
-```
-wget --no-check-certificate https://www.dropbox.com/s/onsjieazu0uytgk/ALLMAPS-install.sh 
-sh ALLMAPS-install.sh
-cp concorde liftOver ~/bin/
-```
-
-If you are somehow stuck, please check out [our installation guide in heavy details](https://github.com/tanghaibao/jcvi/wiki/ALLMAPS:-How-to-install).
-
 ## Walk-through example
 We would like to use a small example to showcase what you can do with ALLMAPS. In this example, we have two maps, and scaffold sequences. Our goal is to use the two maps, to order and orient the genomic scaffolds into chromosomes. Download the test dataset [here](https://www.dropbox.com/s/b497bi2b594m6fp/ALLMAPS-testdata.zip). We have the following files:
 * scaffold sequences (`scaffolds.fasta`)
