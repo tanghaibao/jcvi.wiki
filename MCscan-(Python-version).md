@@ -180,6 +180,17 @@ Note that the shade now turns into lines instead of the Bezier curve before.
 
 ![Grape-peach-karyotype-line](https://www.dropbox.com/s/vvql9yd4k6ihzjt/grape.peach.karyotype-line.png?raw=1)
 
+We can also have alternative chromosome style:
+
+    $ python -m jcvi.graphics.karyotype seqids layout --chrstyle=rect
+
+<img width="1067" alt="image" src="https://user-images.githubusercontent.com/106987/216888791-7600913f-12a8-4ae0-91e6-94f1447961fb.png">
+
+    $ python -m jcvi.graphics.karyotype seqids layout --chrstyle=roundrect
+
+<img width="1069" alt="image" src="https://user-images.githubusercontent.com/106987/216888908-9b3aabaf-0488-493d-b06a-e70e6b042efd.png">
+
+
 ## Macrosynteny getting fancy
 We can be really creative about karyotype plots! For a start, we can add as many genomes as we want. Let's add cacao. We just need to repeat the downloading and formatting on the cacao genome (extract `cacao.cds` and `cacao.bed`).
 
