@@ -323,7 +323,7 @@ This is awesome. Now we are almost ready. Our new layout file ``blocks2.layout``
 
 Note we have changed the ``ratio`` for peach and cacao to ``.5`` to let them fit on the canvas. For publication-quality figures, you'll most likely need to tweak this layout file. Like the layout file in the macro-synteny section, edges stanza say connecting grape (column 0) with peach (column 1) and grape (column 0) with cacao (column 2). Now we run:
     
-    $ cat grape.bed peach.bed cacao.bed > grape_peach_cacao.bed
+    $ python -m jcvi.formats.bed merge grape.bed peach.bed cacao.bed -o grape_peach_cacao.bed
     $ python -m jcvi.graphics.synteny blocks2 grape_peach_cacao.bed blocks2.layout
 
 ![Grape-peach-cacao-blocks](https://www.dropbox.com/s/imdou9ukntt4tam/grape-peach-cacao-blocks.png?raw=1)
