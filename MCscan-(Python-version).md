@@ -31,7 +31,7 @@ The first time you try to run the fetch command, the script will ask for your Ph
 
 If you don't have a login, register one [here](https://phytozome.jgi.doe.gov/pz/portal.html). Then you'll be able to see the current list of genomes.
 
-### Update 02/18/2024: Phytozome has recently removed access to `Vvinifera` (grape) while `Ppersica` (peach) is fine, so the tutorial needs to be updated. Please try `Tcacao` (cacao) as a replacement for `Vvinifera` (grape) before I have time to update this wiki accordingly.
+### Update 02/18/2024: Phytozome has recently removed access to `Vvinifera` (grape) while `Ppersica` (peach) is fine, so the tutorial needs to be updated. Please try `Mtruncatula` (medicago) as a replacement for `Vvinifera` (grape) before we have time to update this wiki accordingly.
 
     $ python -m jcvi.apps.fetch phytozome
     ...
