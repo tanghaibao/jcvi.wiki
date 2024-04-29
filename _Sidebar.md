@@ -9,4 +9,6 @@
   * [[GRABSEEDS: How to install]]
   * [[GRABSEEDS: How to tune accuracy]]
 * [[MCscan-(Python-version)]]
+* [[Genome-build]]
+* [[Genome-diversity]]
 * [[Miscellaneous-plotting]]
