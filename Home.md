@@ -11,7 +11,7 @@ GRABSEEDS facilitates computerized extraction of object features and text labels
 #### [MCscan](wiki/MCscan-(Python-version))
 MCscan facilitates pairwise and multiple genome syntenic comparisons and visualizations.
 
-## Case studies
+## More Case studies
 
 #### [Genome build quality control](wiki/Genome-build)
 A suite of tools including genome size survey, genetic map and Hi-C heatmap to check for quality of genome build.
