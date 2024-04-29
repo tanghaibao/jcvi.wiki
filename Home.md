@@ -8,11 +8,19 @@ ALLMAPS anchors genomic scaffolds onto linkage groups to reconstruct chromosomal
 #### [GRABSEEDS](wiki/GRABSEEDS)
 GRABSEEDS facilitates computerized extraction of object features and text labels from digital images in large phenotyping experiments.
 
-#### [MCscan (Python version)](wiki/MCscan-(Python-version))
+#### [MCscan](wiki/MCscan-(Python-version))
 MCscan facilitates pairwise and multiple genome syntenic comparisons and visualizations.
 
+## Case studies
+
+#### [Genome build quality control](wiki/Genome-build)
+A suite of tools including genome size survey, genetic map and Hi-C heatmap to check for quality of genome build.
+
+#### [Breeding and genome diversity](wiki/Genome-diversity)
+A suite of tools including pedigree analysis and CNV between varieties.
+
 #### [Miscellaneus plotting](wiki/Miscellaneous-plotting)
-A number of visualization routines in the package that might be useful to create customized plots.
+A suite of visualization routines in the package that might be useful to create customized plots.
 
 ## FAQ
 <details open>
