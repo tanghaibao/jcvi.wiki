@@ -19,7 +19,7 @@ A suite of tools including genome size survey, genetic map and Hi-C heatmap to c
 #### [Breeding and genome diversity](wiki/Genome-diversity)
 A suite of tools including pedigree analysis and CNV between varieties.
 
-#### [Miscellaneus plotting](wiki/Miscellaneous-plotting)
+#### [Genome features and landscape plotting](wiki/Miscellaneous-plotting)
 A suite of visualization routines in the package that might be useful to create customized plots.
 
 ## FAQ
