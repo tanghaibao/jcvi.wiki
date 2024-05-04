@@ -30,4 +30,20 @@ You can then simply read various genome statistics from the plot, and that the g
 
 ## Genetic map concordance
 
+After genome assembly, we would often like to perform quality control. One of the QC is to compare to the genetic maps of the organism. Assume that you have the genetic map input matrix ([MSTMap](http://alumni.cs.ucr.edu/~yonghui/mstmap.html) format), in file `geneticmap.matrix`.
+
+![geneticmap.matrix.png](https://www.dropbox.com/scl/fi/6rqopgf06md1r3arkflim/geneticmap.matrix.png?rlkey=d3xpi1kmpji4200fvhygn9w1z&st=f6t3l50i&raw=1)
+
+With first column indicating the position in the current genome assembly, in the format of `chr1.12345`, and the following columns indicating the genotypes of each mapping individual.
+
+Our genetic quality control map can then be visualized as a heatmap with one command:
+
+```console
+python -m jcvi.assembly.geneticmap heatmap geneticmap.matrix
+```
+
+![geneticmap.subsample.png](https://www.dropbox.com/scl/fi/l44panpgmzcefzzs47aju/geneticmap.subsample.png?rlkey=g282ii1zgemd00w1s6c5q5yt4&st=0nt9baet&raw=1)
+
+Entries in the heatmap corresponding to the linkage disequilibrium ($r^2$). From the heatmap, you can see a discontinuity on `chr4` and `chr6`, suggesting a potential mis-assembly (or could be a rearrangement between the mapping parents).
+
 ## Hi-C heatmap
