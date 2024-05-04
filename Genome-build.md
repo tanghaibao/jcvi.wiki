@@ -22,9 +22,11 @@ With 1st column the frequency of kmer in the sequencing data, and 2nd column the
 python -m jcvi.assembly.kmer histogram reads.histo "*S. species* ‘Variety 1’" 21
 ```
 
-This takes the kmer counts and the species name that goes in the tile. Finally the size `K` when used to generate the kmer histogram.
+This takes the kmer counts and the species name that goes in the tile. Finally the size `K` when used to generate the kmer histogram. Behind the scenes, a negative binomial mixture model is applied to approximate the various genome statistics, including the ploidy of the genome.
 
 ![reads.png](https://www.dropbox.com/scl/fi/h9ctl39nsly3zb4zrau7o/reads.png?rlkey=to1zkcol3i75u1epjoskg3nvk&st=eu78vg2i&raw=1)
+
+You can then simply read various genome statistics from the plot, and that the genome is a tetraploid.
 
 ## Genetic map concordance
 
