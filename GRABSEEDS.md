@@ -15,7 +15,7 @@ Please check out [our installation guide](https://github.com/tanghaibao/jcvi/wik
 > Following image examples can be downloaded [here](https://www.dropbox.com/s/is4jrmlmmcfdpdp/test-data.zip).
 
 To process single image, for example, ``test.JPG``, run this command:
-```
+```console
 python -m jcvi.graphics.grabseeds seeds test.JPG
 ```
 This command generates a PDF file for debugging purposes while all the identified objects will be written to stdout. The PDF output contains object information layered onto original image. The four panels contain **Original picture**, **Edge detection**, **Object detection**, **Object list**, respectively. These panels are useful in finding the best parameter for object detection.
@@ -26,14 +26,14 @@ In the following example, the image contains a package that interfere with the s
 ![](https://www.dropbox.com/s/1cb3mvk8npi67ja/label0.png?raw=1)
 
 The solution is to extract certain rows (or columns) from original image, for example ``--rows=:800`` will extract the first 800 rows. Please use the coordinates on the axes of the image as a guide.
-```
+```console
 python -m jcvi.graphics.grabseeds seeds label.JPG --rows=:800
 ```
 ![](https://www.dropbox.com/s/xsv88ize4f0t177/label1.png?raw=1)
 
 ### Text label (``--labelrows``, ``--labelcols``)
 To fully automate phenotyping pipeline, placing a text label next to the seeds is a good idea. The packaging in the previous example contains text. Similarly to cropping the image area, ``--labelrows=1200:`` tells the program to run OCR starting on row 1200. Consequently the following command extracts the label as *2013 Sh Backcross 401O2B*.
-```
+```console
 python -m jcvi.graphics.grabseeds seeds label.JPG --rows=:800 --labelrows=1200:
 ```
 ![](https://www.dropbox.com/s/xuc4ter7jitj132/label2.png?raw=1)
@@ -50,7 +50,7 @@ If the photo sessions are long and separated on multiple days, it may be importa
 We recommend using a [ColorChecker](http://en.wikipedia.org/wiki/ColorChecker) to perform the calibration. You can make your own one by printing [this](https://www.dropbox.com/s/qthnnrq79hngf84/colorchecker.pdf) out, and then snap a picture of it. We recommend you later rename this file ``calibrate.JPG`` and place it alongside with the images of the same batch.
 
 Now measure the individual boxes on the paper and record the size in squared cm units. Let's say the size is 1cm2. Your calibration command would be:
-```
+```console
 python -m jcvi.graphics.grabseeds calibrate batch/calibrate.JPG 1
 ```
 ![](https://www.dropbox.com/s/eo5kc4unluhour0/calibrate.png?raw=1)
@@ -60,7 +60,7 @@ It is important to check the PDF debugging file afterwards to make sure the cali
 - Make sure to orient your ColorChecker correctly, not upside-down
 
 The calibration generates a `calibrate.json` file, which you can then use to correct the size and color in the image processing. For example:
-```
+```console
 python -m jcvi.graphics.grabseeds seeds test.JPG --calibrate=batch/calibrate.json
 ```
 For the curious mind, `calibrate.json` includes the pixel-cm-ratio and the RGB linear transform matrix used in color correction.
@@ -92,11 +92,11 @@ For the curious mind, `calibrate.json` includes the pixel-cm-ratio and the RGB l
 Batch processing uses the same command interface as single image processing. However, instead of ``seeds``, use ``batchseeds``.
 
 First, run the calibration if needed, note that you have to replace ``1`` with the real box size that you measured in the ColorChecker printout.
-```
+```console
 python -m jcvi.graphics.grabseeds calibrate batch/calibrate.JPG 1
 ```
 Next, run the batch processing on a folder, for example, ``batch`` below. The batch processing will assume each image within this folder uses the same image processing (like cropping, de-noising). For example:
-```
+```console
 python -m jcvi.graphics.grabseeds batchseeds batch --rows=:800 --labelrows=1200:
 ```
 
