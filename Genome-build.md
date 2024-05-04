@@ -24,7 +24,7 @@ python -m jcvi.assembly.kmer histogram reads.histo "*S. species* ‘Variety 1’
 
 This takes the kmer counts and the species name that goes in the tile. Finally the size `K` when used to generate the kmer histogram.
 
-![reads.png](https://www.dropbox.com/scl/fi/h9ctl39nsly3zb4zrau7o/reads.png?raw=1)
+![reads.png](https://www.dropbox.com/scl/fi/h9ctl39nsly3zb4zrau7o/reads.png?rlkey=to1zkcol3i75u1epjoskg3nvk&st=eu78vg2i&raw=1)
 
 ## Genetic map concordance
 
