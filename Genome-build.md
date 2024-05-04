@@ -47,3 +47,33 @@ python -m jcvi.assembly.geneticmap heatmap geneticmap.matrix
 Entries in the heatmap corresponding to the linkage disequilibrium ($r^2$). From the heatmap, you can see a discontinuity on `chr4` and `chr6`, suggesting a potential mis-assembly (or could be a rearrangement between the mapping parents).
 
 ## Hi-C heatmap
+
+Similarly, the genome quality can also be assessed using a Hi-C heatmap. This can be more common nowadays compared to using genetic map.
+
+Assume that you have the Hi-C reads mapped to the genome assembly, in `hic.bam`.
+
+```console
+python -m jcvi.assembly.hic bam2mat hic.bam
+```
+
+This will generate two files - `hic.resolution_500000.npy` and `hic.resolution_500000.json`, which can be visualized.
+
+```console
+python -m jcvi.assembly.hic heatmap \
+    hic.resolution_500000.npy \
+    hic.resolution_500000.json \
+    --title="*S. species* Hi-C contact map" \
+    --groups=groups
+```
+
+![hic.resolution_500000.png](https://www.dropbox.com/scl/fi/czrzs02zf5x1tkluqn5gm/hic.resolution_500000.png?rlkey=avwz6hhycao21t75locfhyity&st=qxtas5q9&raw=1)
+
+Aside from the configurable title, the `groups` file can control if certain chromosomes should be highlighted together with specific colors. For example,
+
+```
+Chr01_A,Chr01_B g
+Chr02_A,Chr02_B g
+Chr03_A,Chr03_B g
+```
+
+This allows `Chr01_A` and `Chr01_B` to be plotted together with a green (`g`) highlight.
