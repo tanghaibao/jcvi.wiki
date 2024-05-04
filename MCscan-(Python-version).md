@@ -31,7 +31,8 @@ The first time you try to run the fetch command, the script will ask for your Ph
 
 If you don't have a login, register one [here](https://phytozome.jgi.doe.gov/pz/portal.html). Then you'll be able to see the current list of genomes.
 
-### Update 02/18/2024: Phytozome has recently removed direct download to `Vvinifera` (grape) while `Ppersica` (peach) is fine, so the tutorial needs to be updated. Please download Vvinifera files via the Phytozome portal (cds and gff) before we have time to update this wiki accordingly.
+> [!CAUTION]
+> Phytozome has recently removed direct download to `Vvinifera` (grape) while `Ppersica` (peach) is fine, so the tutorial needs to be updated. Please download Vvinifera files via the Phytozome portal (cds and gff) before we have time to update this wiki accordingly.
 
 <img width="1454" alt="image" src="https://github.com/tanghaibao/jcvi/assets/106987/e5f86b2b-ad99-4f16-b3e3-4980231db048">
 
