@@ -58,7 +58,7 @@ You can do this in EXCEL, but remember to save as "comma-separated format".
 For the test maps, both maps are properly formatted, so you can skip this step. Additionally, please note that ALLMAPS supports a wide array of mapping evidence. For possible conversion for your own data, check out the article on [How to use different types of genomic maps](https://github.com/tanghaibao/jcvi/wiki/ALLMAPS:-How-to-use-different-types-of-genomic-maps).
 
 #### Step 2. Merge the two maps together. This will generate a weights file (`weights.txt`) and the input bed file (`JM-2.bed`).
-```
+```console
 python -m jcvi.assembly.allmaps merge JMMale.csv JMFemale.csv -o JM-2.bed
 ```
 
@@ -70,7 +70,7 @@ JMMale 1
 The first map (first line) in the weights file is important since other maps will be partitioned according to this map. Please pick the map that matches the expected number of chromosomes.
 
 #### Step 4. Run scaffold ordering, which takes the input bed file and original scaffold FASTA file.
-```
+```console
 python -m jcvi.assembly.allmaps path JM-2.bed scaffolds.fasta
 ```
 
@@ -126,7 +126,7 @@ ALLMAPS provide some way to splitting chimeric contigs, although most users woul
 
 #### Estimate gap lengths
 ALLMAPS can estimate sizes for inter-scaffold gaps, through the conversion from genetic distance (for example, centi-Morgan used in genetic maps) to physical distance. The default inter-scaffold gap size is 100, which according to Genbank convention, indicates a gap with unknown size. The following command will re-estimate gap sizes based on distance conversion, and generate a new AGP file `JM-2.estimategaps.agp`.
-```
+```console
 python -m jcvi.assembly.allmaps estimategaps JM-2.bed
 ```
 
@@ -134,7 +134,7 @@ Please check out [ALLMAPS: How to estimate gap sizes](https://github.com/tanghai
 
 #### Use different types of genomic maps in ALLMAPS
 The above example assumes genetic maps as input data. ALLMAPS support other types of maps in BED format, and multiple BED files can be merged into a single input file, using `mergebed`.
-```
+```console
 python -m jcvi.assembly.allmaps mergebed opticalmap.bed geneticmap.bed synteny.bed -o merged.bed
 ```
 
