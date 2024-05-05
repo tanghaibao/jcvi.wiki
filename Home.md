@@ -13,14 +13,14 @@ MCscan facilitates pairwise and multiple genome syntenic comparisons and visuali
 
 ## More Case studies
 
+#### [Genome features and landscape plotting](wiki/Miscellaneous-plotting)
+A suite of visualization routines in the package that might be useful to create customized plots.
+
 #### [Genome build quality control](wiki/Genome-build)
 A suite of tools including genome size survey, genetic map and Hi-C heatmap to check for quality of genome build.
 
 #### [Breeding and genome diversity](wiki/Genome-diversity)
 A suite of tools including pedigree analysis and CNV between varieties.
-
-#### [Genome features and landscape plotting](wiki/Miscellaneous-plotting)
-A suite of visualization routines in the package that might be useful to create customized plots.
 
 ## FAQ
 <details open>
