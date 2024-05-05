@@ -1,11 +1,11 @@
-We have included a suite of tools including pedigree analysis and variation between varieties. These tools can be useful in re-sequencing projects aiming at study of genome diversity.
+We have included a suite of tools including pedigree analysis and variation between varieties. These tools can be useful in re-sequencing projects aiming at the study of genome diversity.
 
 > [!TIP]
 > Download the test dataset [here](https://www.dropbox.com/scl/fi/shxldqsxnj9r38hn05ygc/genomebuild-testdata.zip?dl=1).
 
 ## Pedigree analysis
 
-One basis analysis is to visualize pedigrees between varieties that illustrate breeding history. The pedigree information can be encoded in a standard `.ped` file.
+One basic analysis is to visualize pedigrees between varieties that illustrate breeding history. The pedigree information can be encoded in a standard `.ped` file.
 
 ```
 #Family ID	Individual ID	Paternal ID	Maternal ID	Sex (1=male; 2=female; other=unknown)	Phenotype	
