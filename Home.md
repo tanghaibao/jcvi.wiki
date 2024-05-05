@@ -19,7 +19,7 @@ A suite of visualization routines in the package that might be useful to create 
 #### [Genome build quality control](wiki/Genome-build)
 A suite of tools including genome size survey, genetic map and Hi-C heatmap to check for quality of genome build.
 
-#### [Breeding and genome diversity](wiki/Genome-diversity)
+#### [Pedigree and genome diversity](wiki/Genome-diversity)
 A suite of tools including pedigree analysis and genomic variations between varieties.
 
 ## FAQ
