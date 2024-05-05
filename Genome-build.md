@@ -1,4 +1,4 @@
-We have included a suite of tools including genome size survey, genetic map and Hi-C heatmap to check for quality of genome build.
+We have included a suite of tools including genome size survey, genetic map and Hi-C heatmap concordance to check for quality of genome build.
 
 > [!TIP]
 > Download the test dataset [here](https://www.dropbox.com/scl/fi/shxldqsxnj9r38hn05ygc/genomebuild-testdata.zip?dl=1).
