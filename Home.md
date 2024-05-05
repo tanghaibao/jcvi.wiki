@@ -20,7 +20,7 @@ A suite of visualization routines in the package that might be useful to create 
 A suite of tools including genome size survey, genetic map and Hi-C heatmap to check for quality of genome build.
 
 #### [Breeding and genome diversity](wiki/Genome-diversity)
-A suite of tools including pedigree analysis and CNV between varieties.
+A suite of tools including pedigree analysis and genomic variations between varieties.
 
 ## FAQ
 <details open>
