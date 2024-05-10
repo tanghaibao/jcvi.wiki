@@ -14,6 +14,13 @@ Please check out [our installation guide](https://github.com/tanghaibao/jcvi/wik
 > [!TIP]
 > Following image examples can be downloaded [here](https://www.dropbox.com/s/is4jrmlmmcfdpdp/test-data.zip).
 
+> [!WARNING]
+> You may need to set `MAGICK_HOME` first on some systems. For example, on macOS,
+>
+> ```
+> export MAGICK_HOME=/opt/homebrew/opt/imagemagick
+> ```
+
 To process single image, for example, ``test.JPG``, run this command:
 ```console
 python -m jcvi.graphics.grabseeds seeds test.JPG
