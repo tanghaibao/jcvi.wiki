@@ -15,7 +15,7 @@ Please check out [our installation guide](https://github.com/tanghaibao/jcvi/wik
 > Following image examples can be downloaded [here](https://www.dropbox.com/s/is4jrmlmmcfdpdp/test-data.zip).
 
 > [!WARNING]
-> You may need to set `MAGICK_HOME` first on some systems. For example, on macOS,
+> You may need to set `MAGICK_HOME` first on some systems. For example, on macOS M1 you need to have,
 >
 > ```
 > export MAGICK_HOME=/opt/homebrew/opt/imagemagick
