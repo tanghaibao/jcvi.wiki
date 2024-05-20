@@ -2,6 +2,16 @@ Examples below show the command line usage of GRABSEEDS, in particular, how to s
 
 *Please note: the following image examples can be downloaded [here](https://www.dropbox.com/s/is4jrmlmmcfdpdp/test-data.zip).*
 
+### Use Segment Anything (``--filter sam``)
+The easiest fix is to use a more powerful, deep learning based segmentation - [Segment Anything](https://github.com/facebookresearch/segment-anything). For example, the following image can be difficult given the white background.
+
+```
+python -m jcvi.graphics.grabseeds seeds tobacco3.png --filter sam --sam-checkpoint sam_vit_h_4b8939.pth
+```
+![](https://www.dropbox.com/scl/fi/2u55430oueadpxnr5m7ko/tobacco3.png?rlkey=utdatgzpfl1fc72u87xy1srke&st=p4qju8ce&raw=1)
+
+You will need to download `sam_vit_h_4b8939.pth` from [segment-anything](https://github.com/facebookresearch/segment-anything).
+
 ### Noisy background (``--sigma``)
 In the following example, the default settings identified certain features that interfere with the real objects.
 ![](https://www.dropbox.com/s/uuugd17c9rq5ypa/noisy0.png?raw=1)
