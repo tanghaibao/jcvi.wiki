@@ -39,7 +39,7 @@ $ export PYTHONPATH=~/code:$PYTHONPATH
 If you are somehow stuck, you might need to install the libraries manually, please check out [our installation guide in heavy detail](https://github.com/tanghaibao/jcvi/wiki/ALLMAPS:-How-to-install).
 
 ## Walk-through example
-We would like to use a small example to showcase what you can do with ALLMAPS. In this example, we have two maps and scaffold sequences. Our goal is to use the two maps, to order and orient the genomic scaffolds into chromosomes. Download the test dataset [here](https://www.dropbox.com/s/b497bi2b594m6fp/ALLMAPS-testdata.zip). We have the following files:
+We would like to use a small example to showcase what you can do with ALLMAPS. In this example, we have two maps and scaffold sequences. Our goal is to use the two maps, to order and orient the genomic scaffolds into chromosomes. Download the test dataset [here](https://www.dropbox.com/s/b497bi2b594m6fp/ALLMAPS-testdata.zip?dl=1). We have the following files:
 * scaffold sequences (`scaffolds.fasta`)
 * Map 1 (`JMMale.csv`)
 * Map 2 (`JMFemale.csv`)
