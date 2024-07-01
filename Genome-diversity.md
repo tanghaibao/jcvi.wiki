@@ -1,7 +1,7 @@
 We have included a suite of tools including pedigree analysis and variation between varieties. These tools can be useful in re-sequencing projects aiming at the study of genome diversity.
 
 > [!TIP]
-> Download the test dataset [here](https://www.dropbox.com/scl/fi/shxldqsxnj9r38hn05ygc/genomebuild-testdata.zip?dl=1).
+> Download the test dataset [here](https://www.dropbox.com/scl/fi/shxldqsxnj9r38hn05ygc/genomebuild-testdata.zip?rlkey=hpvnlu77xv1o9i6qs4s3ynymj&st=oz62g6kc&dl=1).
 
 ## Pedigree analysis
 
