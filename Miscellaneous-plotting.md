@@ -77,7 +77,7 @@ The following steps look daunting, but are simply data preparations. Just bear w
 
 First, download the standard GFF annotations for genes and repeats.
 
-```console
+```bash
 # Download the complete Arabidopsis thaliana genome sequence (TAIR10)
 wget https://www.arabidopsis.org/download_files/Genes/TAIR10_genome_release/TAIR10_chromosome_files/TAIR10_chr_all.fas.gz
 
@@ -97,7 +97,7 @@ GENOME=TAIR10_GFF3_genes.gff
 
 We would then convert these annotations to `BED` format for easier manipulation and visualization.
 
-```console
+```bash
 # Convert specific repeat types from GFF3 to BED format for easier manipulation and visualization
 python -m jcvi.formats.gff bed --type helitron --key=ID $REPEAT -o Helitron.bed
 python -m jcvi.formats.gff bed --type hAT_TIR_transposon --key=ID $REPEAT -o hAT.bed
