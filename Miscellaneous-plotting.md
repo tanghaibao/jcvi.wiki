@@ -1,7 +1,7 @@
 We have included a number of visualization routines in the `jcvi` package that might be useful to create customized plots. This is a common visualization task in genomics - to see where the various features are.
 
 > [!TIP]
-> You don't actually need test data for this section. However, you can still download the following data and run script [here](https://www.dropbox.com/scl/fi/shxldqsxnj9r38hn05ygc/genomebuild-testdata.zip?dl=1).
+> You don't actually need test data for this section. However, you can still download the following data and run script [here](https://www.dropbox.com/scl/fi/shxldqsxnj9r38hn05ygc/genomebuild-testdata.zip?rlkey=hpvnlu77xv1o9i6qs4s3ynymj&st=oz62g6kc&dl=1).
 
 ## Chromosome painting
 
