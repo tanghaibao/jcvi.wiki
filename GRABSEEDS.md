@@ -9,8 +9,8 @@ Phenotyping plant organs (seeds, flowers, leaves, fruits, nuts) is important in 
 > [!TIP]
 > GRABSEEDS is now published in Plant Methods!
 >
-> _Tang et al._ (2024) GRABSEEDS: extraction of plant organ traits through 
-> image analysis [Plant Methods](https://plantmethods.biomedcentral.com/articles/10.1186/s13007-024-01268-2)
+> _Tang et al. (2024) GRABSEEDS: extraction of plant organ traits through 
+> image analysis. [Plant Methods](https://plantmethods.biomedcentral.com/articles/10.1186/s13007-024-01268-2)_
 
 ## Installation
 Please check out [our installation guide](https://github.com/tanghaibao/jcvi/wiki/GRABSEEDS:-How-to-install).
