@@ -6,6 +6,12 @@ Phenotyping plant organs (seeds, flowers, leaves, fruits, nuts) is important in 
 * Robust against lighting condition, noisy background and overlapping seeds
 * Label recognition towards full automation of seed phenotyping projects
 
+> [!TIP]
+> GRABSEEDS is now published in Plant Methods!
+>
+> _Tang et al._ (2024) GRABSEEDS: extraction of plant organ traits through 
+> image analysis [Plant Methods](https://plantmethods.biomedcentral.com/articles/10.1186/s13007-024-01268-2)
+
 ## Installation
 Please check out [our installation guide](https://github.com/tanghaibao/jcvi/wiki/GRABSEEDS:-How-to-install).
 
