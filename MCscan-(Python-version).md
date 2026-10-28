@@ -24,7 +24,7 @@ Additionally, [JBrowse2](https://jbrowse.org/jb2/) now supports direct visualiza
 For MCscan to work, we'll need sequences (``FASTA`` format) and coordinates (``BED`` format). For this example, let's get these data from [Phytozome](https://phytozome-next.jgi.doe.gov/).
 
 > [!NOTE]
-> Phytozome downloads now go through the [JGI Data Portal API](https://files.jgi.doe.gov/apidoc/), which requires `jcvi` newer than v1.6.7. Until the next release, install from GitHub: `pip install git+https://github.com/tanghaibao/jcvi.git`.
+> Phytozome downloads now go through the [JGI Data Portal API](https://files.jgi.doe.gov/apidoc/), which requires `jcvi` v1.6.8 or later: `pip install -U jcvi`.
 
 Downloading requires a JGI session token. Log in (or register) at the [JGI Data Portal](https://data.jgi.doe.gov), click your avatar in the upper-right, then "Copy My Session Token". Either set it as an environment variable, or paste it when the fetch command prompts for it (`jcvi` will not store your token or send it anywhere other than JGI).
 
