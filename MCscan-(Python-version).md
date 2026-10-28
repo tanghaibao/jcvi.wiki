@@ -21,42 +21,20 @@ Let's assume that you want to perform synteny comparison between ``grape`` and `
 Additionally, [JBrowse2](https://jbrowse.org/jb2/) now supports direct visualization of `.anchors` format, generated below.
 
 ## Download data
-For MCscan to work, we'll need sequences (``FASTA`` format) and coordinates (``BED`` format). For this example, let's get these data from [Phytozome](https://phytozome.jgi.doe.gov/pz/portal.html).
+For MCscan to work, we'll need sequences (``FASTA`` format) and coordinates (``BED`` format). For this example, let's get these data from [Phytozome](https://phytozome-next.jgi.doe.gov/).
 
-The first time you try to run the fetch command, the script will ask for your Phytozome login (`jcvi` will not store or send your Phytozome login anywhere).
+> [!NOTE]
+> Phytozome downloads now go through the [JGI Data Portal API](https://files.jgi.doe.gov/apidoc/), which requires `jcvi` newer than v1.6.7. Until the next release, install from GitHub: `pip install git+https://github.com/tanghaibao/jcvi.git`.
 
-    $ python -m jcvi.apps.fetch phytozome
-    Phytozome Login: xxxxxxxx
-    Phytozome Password:
+Downloading requires a JGI session token. Log in (or register) at the [JGI Data Portal](https://data.jgi.doe.gov), click your avatar in the upper-right, then "Copy My Session Token". Either set it as an environment variable, or paste it when the fetch command prompts for it (`jcvi` will not store your token or send it anywhere other than JGI).
 
-If you don't have a login, register one [here](https://phytozome.jgi.doe.gov/pz/portal.html). Then you'll be able to see the current list of genomes.
+    $ export JGI_SESSION_TOKEN='<paste your session token>'
 
-> [!CAUTION]
-> Phytozome has recently removed direct download to `Vvinifera` (grape) while `Ppersica` (peach) is fine, so the tutorial needs to be updated. Please download Vvinifera files via the Phytozome portal (cds and gff) before we have time to update this wiki accordingly.
+In a notebook (e.g. Google Colab), use `%env JGI_SESSION_TOKEN=<paste your session token>` instead.
 
-<img width="1454" alt="image" src="https://github.com/tanghaibao/jcvi/assets/106987/e5f86b2b-ad99-4f16-b3e3-4980231db048">
+Species are given as Phytozome short names (e.g. `Ppersica`), which pick the newest genome of that species, or as Phytozome genome ids, which pick a specific genome. Here we use `145` for the Genoscope 12X grape annotation that the rest of this tutorial is based on (`Vvinifera` would get the newer v2.1 genome instead). You can browse the genomes and their ids on [Phytozome](https://phytozome-next.jgi.doe.gov/).
 
-    $ python -m jcvi.apps.fetch phytozome
-    ...
-                 ZmaysPH207                      Zmays
-                    Zmarina                  Vvinifera
-                   Vcarteri                  Tpratense
-                     Tcacao                   Sviridis
-                 Stuberosum                  Spurpurea
-                 Spolyrhiza            Smoellendorffii
-              Slycopersicum                   Sitalica
-                    Sfallax                   Sbicolor
-                  Rcommunis                  Pvulgaris
-                  Pvirgatum               Ptrichocarpa
-                   Ppersica                    Ppatens
-                    Phallii                  Othomaeum
-             OsativaKitaake                    Osativa
-               Olucimarinus                Mtruncatula
-                  MspRCC299           MpusillaCCMP1545
-                Mpolymorpha                  Mguttatus
-                 Mesculenta                 Mdomestica
-    ...
-    $ python -m jcvi.apps.fetch phytozome Vvinifera,Ppersica
+    $ python -m jcvi.apps.fetch phytozome 145,Ppersica
     ...
     $ ls
     Ppersica_298_v2.1.cds.fa.gz              Vvinifera_145_Genoscope.12X.cds.fa.gz
@@ -199,7 +177,7 @@ We can also have alternative chromosome style:
 ## Macrosynteny getting fancy
 We can be really creative about karyotype plots! For a start, we can add as many genomes as we want. Let's add cacao. We just need to repeat the downloading and formatting on the cacao genome (extract `cacao.cds` and `cacao.bed`).
 
-    $ python -m jcvi.apps.fetch phytozome Tcacao
+    $ python -m jcvi.apps.fetch phytozome 233  # Tcacao v1.1
     $ python -m jcvi.formats.gff bed --type=mRNA --key=Name Tcacao_233_v1.1.gene.gff3.gz -o cacao.bed
     $ python -m jcvi.formats.fasta format Tcacao_233_v1.1.cds.fa.gz cacao.cds
 
